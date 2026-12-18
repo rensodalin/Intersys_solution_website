@@ -8,7 +8,7 @@ import constructionBlueprintImg from "@/assets/construction_blueprint.png";
 const metrics = [
   {
     prefix: "More than",
-    value: 100,
+    // value: 100,
     suffix: "+",
     label: "Projects Completed",
     desc: "Successfully delivered high-tier ELV projects across Cambodia.",

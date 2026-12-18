@@ -1,15 +1,20 @@
-import mongoose from "mongoose";
+﻿import mongoose from "mongoose";
+import dns from "node:dns";
 
 const connectDB = async () => {
     try {
         if (!process.env.URI) {
             throw new Error("URI is not defined in the environment variables.");
         }
+
+        dns.setServers(["8.8.8.8", "1.1.1.1"]);
+
         await mongoose.connect(process.env.URI);
-        console.log("MongoDB connected successfully");
+
+        console.log("MongoDB connected successfully!");
     } catch (error) {
-        console.error("MongoDB connection failed:", error.message);
-        process.exit(1); // Exit process with failure
+        console.error("MongoDB connection failed:", error);
+        throw error;
     }
 };
 
