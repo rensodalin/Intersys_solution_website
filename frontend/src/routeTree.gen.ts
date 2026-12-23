@@ -9,137 +9,67 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as WhyChooseRouteImport } from './routes/why-choose'
-import { Route as WarrantyRouteImport } from './routes/warranty'
-import { Route as TechnicalTipsRouteImport } from './routes/technical-tips'
-import { Route as SupportRouteImport } from './routes/support'
-import { Route as ServicesRouteImport } from './routes/services'
-import { Route as SectorsRouteImport } from './routes/sectors'
-import { Route as RequestQuoteRouteImport } from './routes/request-quote'
-import { Route as ProjectsRouteImport } from './routes/projects'
-import { Route as ProductsRouteImport } from './routes/products'
-import { Route as PortfolioRouteImport } from './routes/portfolio'
-import { Route as PartnersRouteImport } from './routes/partners'
-import { Route as MyAccountRouteImport } from './routes/my-account'
-import { Route as LoginRouteImport } from './routes/login'
-import { Route as DocumentCenterRouteImport } from './routes/document-center'
-import { Route as CredentialsRouteImport } from './routes/credentials'
-import { Route as ContactRouteImport } from './routes/contact'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as TechnicalTipsIndexRouteImport } from './routes/technical-tips.index'
-import { Route as SectorsIndexRouteImport } from './routes/sectors.index'
-import { Route as ProductsIndexRouteImport } from './routes/products.index'
-import { Route as InsightsIndexRouteImport } from './routes/insights.index'
-import { Route as EventsIndexRouteImport } from './routes/events.index'
-import { Route as BlogIndexRouteImport } from './routes/blog.index'
-import { Route as AdminIndexRouteImport } from './routes/admin/index'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CredentialsRouteImport } from './routes/credentials'
+import { Route as DocumentCenterRouteImport } from './routes/document-center'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as MyAccountRouteImport } from './routes/my-account'
+import { Route as PartnersRouteImport } from './routes/partners'
+import { Route as PortfolioRouteImport } from './routes/portfolio'
+import { Route as ProductsRouteImport } from './routes/products'
+import { Route as ProjectsRouteImport } from './routes/projects'
+import { Route as RequestQuoteRouteImport } from './routes/request-quote'
+import { Route as SectorsRouteImport } from './routes/sectors'
+import { Route as ServicesRouteImport } from './routes/services'
+import { Route as SupportRouteImport } from './routes/support'
+import { Route as TechnicalTipsRouteImport } from './routes/technical-tips'
+import { Route as WarrantyRouteImport } from './routes/warranty'
+import { Route as WhyChooseRouteImport } from './routes/why-choose'
 import { Route as AboutIndexRouteImport } from './routes/about/index'
-import { Route as TechnicalTipsTipIdRouteImport } from './routes/technical-tips.$tipId'
-import { Route as ServicesVesdaRouteImport } from './routes/services_.vesda'
-import { Route as ServicesSurveillanceRouteImport } from './routes/services_.surveillance'
-import { Route as ServicesRoomControlRouteImport } from './routes/services_.room-control'
-import { Route as ServicesPublicAddressRouteImport } from './routes/services_.public-address'
-import { Route as ServicesLeakDetectionRouteImport } from './routes/services_.leak-detection'
-import { Route as ServicesIntrusionSystemRouteImport } from './routes/services_.intrusion-system'
-import { Route as ServicesFireAlarmRouteImport } from './routes/services_.fire-alarm'
-import { Route as ServicesCustomSolutionRouteImport } from './routes/services_.custom-solution'
-import { Route as ServicesCarParkingRouteImport } from './routes/services_.car-parking'
-import { Route as ServicesBuildingManagementRouteImport } from './routes/services_.building-management'
-import { Route as ServicesAudioVisualRouteImport } from './routes/services_.audio-visual'
-import { Route as ServicesAccessControlRouteImport } from './routes/services_.access-control'
-import { Route as SectorsSectorIdRouteImport } from './routes/sectors.$sectorId'
-import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
-import { Route as EventsEventIdRouteImport } from './routes/events.$eventId'
+import { Route as AdminIndexRouteImport } from './routes/admin/index'
+import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as EventsIndexRouteImport } from './routes/events.index'
+import { Route as EventsEventIdRouteImport } from './routes/events.$eventId'
+import { Route as InsightsIndexRouteImport } from './routes/insights.index'
+import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
+import { Route as ProductsIndexRouteImport } from './routes/products.index'
+import { Route as SectorsIndexRouteImport } from './routes/sectors.index'
+import { Route as SectorsSectorIdRouteImport } from './routes/sectors.$sectorId'
+import { Route as ServicesAccessControlRouteImport } from './routes/services_.access-control'
+import { Route as ServicesAudioVisualRouteImport } from './routes/services_.audio-visual'
+import { Route as ServicesBuildingManagementRouteImport } from './routes/services_.building-management'
+import { Route as ServicesCarParkingRouteImport } from './routes/services_.car-parking'
+import { Route as ServicesCustomSolutionRouteImport } from './routes/services_.custom-solution'
+import { Route as ServicesFireAlarmRouteImport } from './routes/services_.fire-alarm'
+import { Route as ServicesIntrusionSystemRouteImport } from './routes/services_.intrusion-system'
+import { Route as ServicesLeakDetectionRouteImport } from './routes/services_.leak-detection'
+import { Route as ServicesPublicAddressRouteImport } from './routes/services_.public-address'
+import { Route as ServicesRoomControlRouteImport } from './routes/services_.room-control'
+import { Route as ServicesSurveillanceRouteImport } from './routes/services_.surveillance'
+import { Route as ServicesVesdaRouteImport } from './routes/services_.vesda'
+import { Route as TechnicalTipsIndexRouteImport } from './routes/technical-tips.index'
+import { Route as TechnicalTipsTipIdRouteImport } from './routes/technical-tips.$tipId'
 import { Route as ProductsSlugIndexRouteImport } from './routes/products.$slug.index'
-import { Route as TechnicalTipsSystemSystemSlugRouteImport } from './routes/technical-tips.system.$systemSlug'
-import { Route as ProductsDetailProductIdRouteImport } from './routes/products.detail.$productId'
-import { Route as ProductsSlugSubcategoryRouteImport } from './routes/products.$slug.$subcategory'
 import { Route as ProductsSlugSplatRouteImport } from './routes/products.$slug.$'
-import { Route as ProductsAccessControlSaltoProductIdRouteImport } from './routes/products.access-control.salto.$productId'
-import { Route as ProductsAccessControlHoneywellUpgradesRouteImport } from './routes/products.access-control.honeywell.upgrades'
-import { Route as ProductsAccessControlHoneywellSoftwareRouteImport } from './routes/products.access-control.honeywell.software'
-import { Route as ProductsAccessControlHoneywellReadersRouteImport } from './routes/products.access-control.honeywell.readers'
-import { Route as ProductsAccessControlHoneywellLobbyKiosksRouteImport } from './routes/products.access-control.honeywell.lobby-kiosks'
-import { Route as ProductsAccessControlHoneywellDoorHardwareRouteImport } from './routes/products.access-control.honeywell.door-hardware'
-import { Route as ProductsAccessControlHoneywellCredentialsRouteImport } from './routes/products.access-control.honeywell.credentials'
-import { Route as ProductsAccessControlHoneywellControlPanelsRouteImport } from './routes/products.access-control.honeywell.control-panels'
-import { Route as ProductsAccessControlHoneywellControlPanelKitsRouteImport } from './routes/products.access-control.honeywell.control-panel-kits'
+import { Route as ProductsSlugSubcategoryRouteImport } from './routes/products.$slug.$subcategory'
+import { Route as ProductsDetailProductIdRouteImport } from './routes/products.detail.$productId'
+import { Route as TechnicalTipsSystemSystemSlugRouteImport } from './routes/technical-tips.system.$systemSlug'
 import { Route as ProductsAccessControlHoneywellAccessoriesRouteImport } from './routes/products.access-control.honeywell.accessories'
+import { Route as ProductsAccessControlHoneywellControlPanelKitsRouteImport } from './routes/products.access-control.honeywell.control-panel-kits'
+import { Route as ProductsAccessControlHoneywellControlPanelsRouteImport } from './routes/products.access-control.honeywell.control-panels'
+import { Route as ProductsAccessControlHoneywellCredentialsRouteImport } from './routes/products.access-control.honeywell.credentials'
+import { Route as ProductsAccessControlHoneywellDoorHardwareRouteImport } from './routes/products.access-control.honeywell.door-hardware'
+import { Route as ProductsAccessControlHoneywellLobbyKiosksRouteImport } from './routes/products.access-control.honeywell.lobby-kiosks'
+import { Route as ProductsAccessControlHoneywellReadersRouteImport } from './routes/products.access-control.honeywell.readers'
+import { Route as ProductsAccessControlHoneywellSoftwareRouteImport } from './routes/products.access-control.honeywell.software'
+import { Route as ProductsAccessControlHoneywellUpgradesRouteImport } from './routes/products.access-control.honeywell.upgrades'
+import { Route as ProductsAccessControlSaltoProductIdRouteImport } from './routes/products.access-control.salto.$productId'
 
-const WhyChooseRoute = WhyChooseRouteImport.update({
-  id: '/why-choose',
-  path: '/why-choose',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const WarrantyRoute = WarrantyRouteImport.update({
-  id: '/warranty',
-  path: '/warranty',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TechnicalTipsRoute = TechnicalTipsRouteImport.update({
-  id: '/technical-tips',
-  path: '/technical-tips',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SupportRoute = SupportRouteImport.update({
-  id: '/support',
-  path: '/support',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesRoute = ServicesRouteImport.update({
-  id: '/services',
-  path: '/services',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SectorsRoute = SectorsRouteImport.update({
-  id: '/sectors',
-  path: '/sectors',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const RequestQuoteRoute = RequestQuoteRouteImport.update({
-  id: '/request-quote',
-  path: '/request-quote',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ProjectsRoute = ProjectsRouteImport.update({
-  id: '/projects',
-  path: '/projects',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ProductsRoute = ProductsRouteImport.update({
-  id: '/products',
-  path: '/products',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PortfolioRoute = PortfolioRouteImport.update({
-  id: '/portfolio',
-  path: '/portfolio',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PartnersRoute = PartnersRouteImport.update({
-  id: '/partners',
-  path: '/partners',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MyAccountRoute = MyAccountRouteImport.update({
-  id: '/my-account',
-  path: '/my-account',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LoginRoute = LoginRouteImport.update({
-  id: '/login',
-  path: '/login',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DocumentCenterRoute = DocumentCenterRouteImport.update({
-  id: '/document-center',
-  path: '/document-center',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CredentialsRoute = CredentialsRouteImport.update({
-  id: '/credentials',
-  path: '/credentials',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -147,44 +77,79 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const CredentialsRoute = CredentialsRouteImport.update({
+  id: '/credentials',
+  path: '/credentials',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TechnicalTipsIndexRoute = TechnicalTipsIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => TechnicalTipsRoute,
-} as any)
-const SectorsIndexRoute = SectorsIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => SectorsRoute,
-} as any)
-const ProductsIndexRoute = ProductsIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => ProductsRoute,
-} as any)
-const InsightsIndexRoute = InsightsIndexRouteImport.update({
-  id: '/insights/',
-  path: '/insights/',
+const DocumentCenterRoute = DocumentCenterRouteImport.update({
+  id: '/document-center',
+  path: '/document-center',
   getParentRoute: () => rootRouteImport,
 } as any)
-const EventsIndexRoute = EventsIndexRouteImport.update({
-  id: '/events/',
-  path: '/events/',
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
   getParentRoute: () => rootRouteImport,
 } as any)
-const BlogIndexRoute = BlogIndexRouteImport.update({
-  id: '/blog/',
-  path: '/blog/',
+const MyAccountRoute = MyAccountRouteImport.update({
+  id: '/my-account',
+  path: '/my-account',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AdminIndexRoute = AdminIndexRouteImport.update({
-  id: '/admin/',
-  path: '/admin/',
+const PartnersRoute = PartnersRouteImport.update({
+  id: '/partners',
+  path: '/partners',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PortfolioRoute = PortfolioRouteImport.update({
+  id: '/portfolio',
+  path: '/portfolio',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsRoute = ProductsRouteImport.update({
+  id: '/products',
+  path: '/products',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsRoute = ProjectsRouteImport.update({
+  id: '/projects',
+  path: '/projects',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RequestQuoteRoute = RequestQuoteRouteImport.update({
+  id: '/request-quote',
+  path: '/request-quote',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SectorsRoute = SectorsRouteImport.update({
+  id: '/sectors',
+  path: '/sectors',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoute = ServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SupportRoute = SupportRouteImport.update({
+  id: '/support',
+  path: '/support',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TechnicalTipsRoute = TechnicalTipsRouteImport.update({
+  id: '/technical-tips',
+  path: '/technical-tips',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WarrantyRoute = WarrantyRouteImport.update({
+  id: '/warranty',
+  path: '/warranty',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WhyChooseRoute = WhyChooseRouteImport.update({
+  id: '/why-choose',
+  path: '/why-choose',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutIndexRoute = AboutIndexRouteImport.update({
@@ -192,54 +157,64 @@ const AboutIndexRoute = AboutIndexRouteImport.update({
   path: '/about/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TechnicalTipsTipIdRoute = TechnicalTipsTipIdRouteImport.update({
-  id: '/$tipId',
-  path: '/$tipId',
-  getParentRoute: () => TechnicalTipsRoute,
-} as any)
-const ServicesVesdaRoute = ServicesVesdaRouteImport.update({
-  id: '/services_/vesda',
-  path: '/services/vesda',
+const AdminIndexRoute = AdminIndexRouteImport.update({
+  id: '/admin/',
+  path: '/admin/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesSurveillanceRoute = ServicesSurveillanceRouteImport.update({
-  id: '/services_/surveillance',
-  path: '/services/surveillance',
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesRoomControlRoute = ServicesRoomControlRouteImport.update({
-  id: '/services_/room-control',
-  path: '/services/room-control',
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesPublicAddressRoute = ServicesPublicAddressRouteImport.update({
-  id: '/services_/public-address',
-  path: '/services/public-address',
+const EventsIndexRoute = EventsIndexRouteImport.update({
+  id: '/events/',
+  path: '/events/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesLeakDetectionRoute = ServicesLeakDetectionRouteImport.update({
-  id: '/services_/leak-detection',
-  path: '/services/leak-detection',
+const EventsEventIdRoute = EventsEventIdRouteImport.update({
+  id: '/events/$eventId',
+  path: '/events/$eventId',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesIntrusionSystemRoute = ServicesIntrusionSystemRouteImport.update({
-  id: '/services_/intrusion-system',
-  path: '/services/intrusion-system',
+const InsightsIndexRoute = InsightsIndexRouteImport.update({
+  id: '/insights/',
+  path: '/insights/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesFireAlarmRoute = ServicesFireAlarmRouteImport.update({
-  id: '/services_/fire-alarm',
-  path: '/services/fire-alarm',
+const InsightsSlugRoute = InsightsSlugRouteImport.update({
+  id: '/insights/$slug',
+  path: '/insights/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesCustomSolutionRoute = ServicesCustomSolutionRouteImport.update({
-  id: '/services_/custom-solution',
-  path: '/services/custom-solution',
+const ProductsIndexRoute = ProductsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ProductsRoute,
+} as any)
+const SectorsIndexRoute = SectorsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => SectorsRoute,
+} as any)
+const SectorsSectorIdRoute = SectorsSectorIdRouteImport.update({
+  id: '/$sectorId',
+  path: '/$sectorId',
+  getParentRoute: () => SectorsRoute,
+} as any)
+const ServicesAccessControlRoute = ServicesAccessControlRouteImport.update({
+  id: '/services_/access-control',
+  path: '/services/access-control',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesCarParkingRoute = ServicesCarParkingRouteImport.update({
-  id: '/services_/car-parking',
-  path: '/services/car-parking',
+const ServicesAudioVisualRoute = ServicesAudioVisualRouteImport.update({
+  id: '/services_/audio-visual',
+  path: '/services/audio-visual',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServicesBuildingManagementRoute =
@@ -248,39 +223,79 @@ const ServicesBuildingManagementRoute =
     path: '/services/building-management',
     getParentRoute: () => rootRouteImport,
   } as any)
-const ServicesAudioVisualRoute = ServicesAudioVisualRouteImport.update({
-  id: '/services_/audio-visual',
-  path: '/services/audio-visual',
+const ServicesCarParkingRoute = ServicesCarParkingRouteImport.update({
+  id: '/services_/car-parking',
+  path: '/services/car-parking',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesAccessControlRoute = ServicesAccessControlRouteImport.update({
-  id: '/services_/access-control',
-  path: '/services/access-control',
+const ServicesCustomSolutionRoute = ServicesCustomSolutionRouteImport.update({
+  id: '/services_/custom-solution',
+  path: '/services/custom-solution',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SectorsSectorIdRoute = SectorsSectorIdRouteImport.update({
-  id: '/$sectorId',
-  path: '/$sectorId',
-  getParentRoute: () => SectorsRoute,
-} as any)
-const InsightsSlugRoute = InsightsSlugRouteImport.update({
-  id: '/insights/$slug',
-  path: '/insights/$slug',
+const ServicesFireAlarmRoute = ServicesFireAlarmRouteImport.update({
+  id: '/services_/fire-alarm',
+  path: '/services/fire-alarm',
   getParentRoute: () => rootRouteImport,
 } as any)
-const EventsEventIdRoute = EventsEventIdRouteImport.update({
-  id: '/events/$eventId',
-  path: '/events/$eventId',
+const ServicesIntrusionSystemRoute = ServicesIntrusionSystemRouteImport.update({
+  id: '/services_/intrusion-system',
+  path: '/services/intrusion-system',
   getParentRoute: () => rootRouteImport,
 } as any)
-const BlogSlugRoute = BlogSlugRouteImport.update({
-  id: '/blog/$slug',
-  path: '/blog/$slug',
+const ServicesLeakDetectionRoute = ServicesLeakDetectionRouteImport.update({
+  id: '/services_/leak-detection',
+  path: '/services/leak-detection',
   getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesPublicAddressRoute = ServicesPublicAddressRouteImport.update({
+  id: '/services_/public-address',
+  path: '/services/public-address',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoomControlRoute = ServicesRoomControlRouteImport.update({
+  id: '/services_/room-control',
+  path: '/services/room-control',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesSurveillanceRoute = ServicesSurveillanceRouteImport.update({
+  id: '/services_/surveillance',
+  path: '/services/surveillance',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesVesdaRoute = ServicesVesdaRouteImport.update({
+  id: '/services_/vesda',
+  path: '/services/vesda',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TechnicalTipsIndexRoute = TechnicalTipsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => TechnicalTipsRoute,
+} as any)
+const TechnicalTipsTipIdRoute = TechnicalTipsTipIdRouteImport.update({
+  id: '/$tipId',
+  path: '/$tipId',
+  getParentRoute: () => TechnicalTipsRoute,
 } as any)
 const ProductsSlugIndexRoute = ProductsSlugIndexRouteImport.update({
   id: '/$slug/',
   path: '/$slug/',
+  getParentRoute: () => ProductsRoute,
+} as any)
+const ProductsSlugSplatRoute = ProductsSlugSplatRouteImport.update({
+  id: '/$slug/$',
+  path: '/$slug/$',
+  getParentRoute: () => ProductsRoute,
+} as any)
+const ProductsSlugSubcategoryRoute = ProductsSlugSubcategoryRouteImport.update({
+  id: '/$slug/$subcategory',
+  path: '/$slug/$subcategory',
+  getParentRoute: () => ProductsRoute,
+} as any)
+const ProductsDetailProductIdRoute = ProductsDetailProductIdRouteImport.update({
+  id: '/detail/$productId',
+  path: '/detail/$productId',
   getParentRoute: () => ProductsRoute,
 } as any)
 const TechnicalTipsSystemSystemSlugRoute =
@@ -289,67 +304,10 @@ const TechnicalTipsSystemSystemSlugRoute =
     path: '/system/$systemSlug',
     getParentRoute: () => TechnicalTipsRoute,
   } as any)
-const ProductsDetailProductIdRoute = ProductsDetailProductIdRouteImport.update({
-  id: '/detail/$productId',
-  path: '/detail/$productId',
-  getParentRoute: () => ProductsRoute,
-} as any)
-const ProductsSlugSubcategoryRoute = ProductsSlugSubcategoryRouteImport.update({
-  id: '/$slug/$subcategory',
-  path: '/$slug/$subcategory',
-  getParentRoute: () => ProductsRoute,
-} as any)
-const ProductsSlugSplatRoute = ProductsSlugSplatRouteImport.update({
-  id: '/$slug/$',
-  path: '/$slug/$',
-  getParentRoute: () => ProductsRoute,
-} as any)
-const ProductsAccessControlSaltoProductIdRoute =
-  ProductsAccessControlSaltoProductIdRouteImport.update({
-    id: '/access-control/salto/$productId',
-    path: '/access-control/salto/$productId',
-    getParentRoute: () => ProductsRoute,
-  } as any)
-const ProductsAccessControlHoneywellUpgradesRoute =
-  ProductsAccessControlHoneywellUpgradesRouteImport.update({
-    id: '/access-control/honeywell/upgrades',
-    path: '/access-control/honeywell/upgrades',
-    getParentRoute: () => ProductsRoute,
-  } as any)
-const ProductsAccessControlHoneywellSoftwareRoute =
-  ProductsAccessControlHoneywellSoftwareRouteImport.update({
-    id: '/access-control/honeywell/software',
-    path: '/access-control/honeywell/software',
-    getParentRoute: () => ProductsRoute,
-  } as any)
-const ProductsAccessControlHoneywellReadersRoute =
-  ProductsAccessControlHoneywellReadersRouteImport.update({
-    id: '/access-control/honeywell/readers',
-    path: '/access-control/honeywell/readers',
-    getParentRoute: () => ProductsRoute,
-  } as any)
-const ProductsAccessControlHoneywellLobbyKiosksRoute =
-  ProductsAccessControlHoneywellLobbyKiosksRouteImport.update({
-    id: '/access-control/honeywell/lobby-kiosks',
-    path: '/access-control/honeywell/lobby-kiosks',
-    getParentRoute: () => ProductsRoute,
-  } as any)
-const ProductsAccessControlHoneywellDoorHardwareRoute =
-  ProductsAccessControlHoneywellDoorHardwareRouteImport.update({
-    id: '/access-control/honeywell/door-hardware',
-    path: '/access-control/honeywell/door-hardware',
-    getParentRoute: () => ProductsRoute,
-  } as any)
-const ProductsAccessControlHoneywellCredentialsRoute =
-  ProductsAccessControlHoneywellCredentialsRouteImport.update({
-    id: '/access-control/honeywell/credentials',
-    path: '/access-control/honeywell/credentials',
-    getParentRoute: () => ProductsRoute,
-  } as any)
-const ProductsAccessControlHoneywellControlPanelsRoute =
-  ProductsAccessControlHoneywellControlPanelsRouteImport.update({
-    id: '/access-control/honeywell/control-panels',
-    path: '/access-control/honeywell/control-panels',
+const ProductsAccessControlHoneywellAccessoriesRoute =
+  ProductsAccessControlHoneywellAccessoriesRouteImport.update({
+    id: '/access-control/honeywell/accessories',
+    path: '/access-control/honeywell/accessories',
     getParentRoute: () => ProductsRoute,
   } as any)
 const ProductsAccessControlHoneywellControlPanelKitsRoute =
@@ -358,10 +316,52 @@ const ProductsAccessControlHoneywellControlPanelKitsRoute =
     path: '/access-control/honeywell/control-panel-kits',
     getParentRoute: () => ProductsRoute,
   } as any)
-const ProductsAccessControlHoneywellAccessoriesRoute =
-  ProductsAccessControlHoneywellAccessoriesRouteImport.update({
-    id: '/access-control/honeywell/accessories',
-    path: '/access-control/honeywell/accessories',
+const ProductsAccessControlHoneywellControlPanelsRoute =
+  ProductsAccessControlHoneywellControlPanelsRouteImport.update({
+    id: '/access-control/honeywell/control-panels',
+    path: '/access-control/honeywell/control-panels',
+    getParentRoute: () => ProductsRoute,
+  } as any)
+const ProductsAccessControlHoneywellCredentialsRoute =
+  ProductsAccessControlHoneywellCredentialsRouteImport.update({
+    id: '/access-control/honeywell/credentials',
+    path: '/access-control/honeywell/credentials',
+    getParentRoute: () => ProductsRoute,
+  } as any)
+const ProductsAccessControlHoneywellDoorHardwareRoute =
+  ProductsAccessControlHoneywellDoorHardwareRouteImport.update({
+    id: '/access-control/honeywell/door-hardware',
+    path: '/access-control/honeywell/door-hardware',
+    getParentRoute: () => ProductsRoute,
+  } as any)
+const ProductsAccessControlHoneywellLobbyKiosksRoute =
+  ProductsAccessControlHoneywellLobbyKiosksRouteImport.update({
+    id: '/access-control/honeywell/lobby-kiosks',
+    path: '/access-control/honeywell/lobby-kiosks',
+    getParentRoute: () => ProductsRoute,
+  } as any)
+const ProductsAccessControlHoneywellReadersRoute =
+  ProductsAccessControlHoneywellReadersRouteImport.update({
+    id: '/access-control/honeywell/readers',
+    path: '/access-control/honeywell/readers',
+    getParentRoute: () => ProductsRoute,
+  } as any)
+const ProductsAccessControlHoneywellSoftwareRoute =
+  ProductsAccessControlHoneywellSoftwareRouteImport.update({
+    id: '/access-control/honeywell/software',
+    path: '/access-control/honeywell/software',
+    getParentRoute: () => ProductsRoute,
+  } as any)
+const ProductsAccessControlHoneywellUpgradesRoute =
+  ProductsAccessControlHoneywellUpgradesRouteImport.update({
+    id: '/access-control/honeywell/upgrades',
+    path: '/access-control/honeywell/upgrades',
+    getParentRoute: () => ProductsRoute,
+  } as any)
+const ProductsAccessControlSaltoProductIdRoute =
+  ProductsAccessControlSaltoProductIdRouteImport.update({
+    id: '/access-control/salto/$productId',
+    path: '/access-control/salto/$productId',
     getParentRoute: () => ProductsRoute,
   } as any)
 
@@ -759,109 +759,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/why-choose': {
-      id: '/why-choose'
-      path: '/why-choose'
-      fullPath: '/why-choose'
-      preLoaderRoute: typeof WhyChooseRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/warranty': {
-      id: '/warranty'
-      path: '/warranty'
-      fullPath: '/warranty'
-      preLoaderRoute: typeof WarrantyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/technical-tips': {
-      id: '/technical-tips'
-      path: '/technical-tips'
-      fullPath: '/technical-tips'
-      preLoaderRoute: typeof TechnicalTipsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/support': {
-      id: '/support'
-      path: '/support'
-      fullPath: '/support'
-      preLoaderRoute: typeof SupportRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services': {
-      id: '/services'
-      path: '/services'
-      fullPath: '/services'
-      preLoaderRoute: typeof ServicesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sectors': {
-      id: '/sectors'
-      path: '/sectors'
-      fullPath: '/sectors'
-      preLoaderRoute: typeof SectorsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/request-quote': {
-      id: '/request-quote'
-      path: '/request-quote'
-      fullPath: '/request-quote'
-      preLoaderRoute: typeof RequestQuoteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/projects': {
-      id: '/projects'
-      path: '/projects'
-      fullPath: '/projects'
-      preLoaderRoute: typeof ProjectsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/products': {
-      id: '/products'
-      path: '/products'
-      fullPath: '/products'
-      preLoaderRoute: typeof ProductsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/portfolio': {
-      id: '/portfolio'
-      path: '/portfolio'
-      fullPath: '/portfolio'
-      preLoaderRoute: typeof PortfolioRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/partners': {
-      id: '/partners'
-      path: '/partners'
-      fullPath: '/partners'
-      preLoaderRoute: typeof PartnersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/my-account': {
-      id: '/my-account'
-      path: '/my-account'
-      fullPath: '/my-account'
-      preLoaderRoute: typeof MyAccountRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/login': {
-      id: '/login'
-      path: '/login'
-      fullPath: '/login'
-      preLoaderRoute: typeof LoginRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/document-center': {
-      id: '/document-center'
-      path: '/document-center'
-      fullPath: '/document-center'
-      preLoaderRoute: typeof DocumentCenterRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/credentials': {
-      id: '/credentials'
-      path: '/credentials'
-      fullPath: '/credentials'
-      preLoaderRoute: typeof CredentialsRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -871,60 +773,109 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/credentials': {
+      id: '/credentials'
+      path: '/credentials'
+      fullPath: '/credentials'
+      preLoaderRoute: typeof CredentialsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/technical-tips/': {
-      id: '/technical-tips/'
-      path: '/'
-      fullPath: '/technical-tips/'
-      preLoaderRoute: typeof TechnicalTipsIndexRouteImport
-      parentRoute: typeof TechnicalTipsRoute
-    }
-    '/sectors/': {
-      id: '/sectors/'
-      path: '/'
-      fullPath: '/sectors/'
-      preLoaderRoute: typeof SectorsIndexRouteImport
-      parentRoute: typeof SectorsRoute
-    }
-    '/products/': {
-      id: '/products/'
-      path: '/'
-      fullPath: '/products/'
-      preLoaderRoute: typeof ProductsIndexRouteImport
-      parentRoute: typeof ProductsRoute
-    }
-    '/insights/': {
-      id: '/insights/'
-      path: '/insights'
-      fullPath: '/insights/'
-      preLoaderRoute: typeof InsightsIndexRouteImport
+    '/document-center': {
+      id: '/document-center'
+      path: '/document-center'
+      fullPath: '/document-center'
+      preLoaderRoute: typeof DocumentCenterRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/events/': {
-      id: '/events/'
-      path: '/events'
-      fullPath: '/events/'
-      preLoaderRoute: typeof EventsIndexRouteImport
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/blog/': {
-      id: '/blog/'
-      path: '/blog'
-      fullPath: '/blog/'
-      preLoaderRoute: typeof BlogIndexRouteImport
+    '/my-account': {
+      id: '/my-account'
+      path: '/my-account'
+      fullPath: '/my-account'
+      preLoaderRoute: typeof MyAccountRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/admin/': {
-      id: '/admin/'
-      path: '/admin'
-      fullPath: '/admin/'
-      preLoaderRoute: typeof AdminIndexRouteImport
+    '/partners': {
+      id: '/partners'
+      path: '/partners'
+      fullPath: '/partners'
+      preLoaderRoute: typeof PartnersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio': {
+      id: '/portfolio'
+      path: '/portfolio'
+      fullPath: '/portfolio'
+      preLoaderRoute: typeof PortfolioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products': {
+      id: '/products'
+      path: '/products'
+      fullPath: '/products'
+      preLoaderRoute: typeof ProductsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects': {
+      id: '/projects'
+      path: '/projects'
+      fullPath: '/projects'
+      preLoaderRoute: typeof ProjectsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/request-quote': {
+      id: '/request-quote'
+      path: '/request-quote'
+      fullPath: '/request-quote'
+      preLoaderRoute: typeof RequestQuoteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sectors': {
+      id: '/sectors'
+      path: '/sectors'
+      fullPath: '/sectors'
+      preLoaderRoute: typeof SectorsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services': {
+      id: '/services'
+      path: '/services'
+      fullPath: '/services'
+      preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/support': {
+      id: '/support'
+      path: '/support'
+      fullPath: '/support'
+      preLoaderRoute: typeof SupportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/technical-tips': {
+      id: '/technical-tips'
+      path: '/technical-tips'
+      fullPath: '/technical-tips'
+      preLoaderRoute: typeof TechnicalTipsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/warranty': {
+      id: '/warranty'
+      path: '/warranty'
+      fullPath: '/warranty'
+      preLoaderRoute: typeof WarrantyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/why-choose': {
+      id: '/why-choose'
+      path: '/why-choose'
+      fullPath: '/why-choose'
+      preLoaderRoute: typeof WhyChooseRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about/': {
@@ -934,116 +885,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/technical-tips/$tipId': {
-      id: '/technical-tips/$tipId'
-      path: '/$tipId'
-      fullPath: '/technical-tips/$tipId'
-      preLoaderRoute: typeof TechnicalTipsTipIdRouteImport
-      parentRoute: typeof TechnicalTipsRoute
-    }
-    '/services_/vesda': {
-      id: '/services_/vesda'
-      path: '/services/vesda'
-      fullPath: '/services/vesda'
-      preLoaderRoute: typeof ServicesVesdaRouteImport
+    '/admin/': {
+      id: '/admin/'
+      path: '/admin'
+      fullPath: '/admin/'
+      preLoaderRoute: typeof AdminIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/services_/surveillance': {
-      id: '/services_/surveillance'
-      path: '/services/surveillance'
-      fullPath: '/services/surveillance'
-      preLoaderRoute: typeof ServicesSurveillanceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services_/room-control': {
-      id: '/services_/room-control'
-      path: '/services/room-control'
-      fullPath: '/services/room-control'
-      preLoaderRoute: typeof ServicesRoomControlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services_/public-address': {
-      id: '/services_/public-address'
-      path: '/services/public-address'
-      fullPath: '/services/public-address'
-      preLoaderRoute: typeof ServicesPublicAddressRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services_/leak-detection': {
-      id: '/services_/leak-detection'
-      path: '/services/leak-detection'
-      fullPath: '/services/leak-detection'
-      preLoaderRoute: typeof ServicesLeakDetectionRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services_/intrusion-system': {
-      id: '/services_/intrusion-system'
-      path: '/services/intrusion-system'
-      fullPath: '/services/intrusion-system'
-      preLoaderRoute: typeof ServicesIntrusionSystemRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services_/fire-alarm': {
-      id: '/services_/fire-alarm'
-      path: '/services/fire-alarm'
-      fullPath: '/services/fire-alarm'
-      preLoaderRoute: typeof ServicesFireAlarmRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services_/custom-solution': {
-      id: '/services_/custom-solution'
-      path: '/services/custom-solution'
-      fullPath: '/services/custom-solution'
-      preLoaderRoute: typeof ServicesCustomSolutionRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services_/car-parking': {
-      id: '/services_/car-parking'
-      path: '/services/car-parking'
-      fullPath: '/services/car-parking'
-      preLoaderRoute: typeof ServicesCarParkingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services_/building-management': {
-      id: '/services_/building-management'
-      path: '/services/building-management'
-      fullPath: '/services/building-management'
-      preLoaderRoute: typeof ServicesBuildingManagementRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services_/audio-visual': {
-      id: '/services_/audio-visual'
-      path: '/services/audio-visual'
-      fullPath: '/services/audio-visual'
-      preLoaderRoute: typeof ServicesAudioVisualRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services_/access-control': {
-      id: '/services_/access-control'
-      path: '/services/access-control'
-      fullPath: '/services/access-control'
-      preLoaderRoute: typeof ServicesAccessControlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sectors/$sectorId': {
-      id: '/sectors/$sectorId'
-      path: '/$sectorId'
-      fullPath: '/sectors/$sectorId'
-      preLoaderRoute: typeof SectorsSectorIdRouteImport
-      parentRoute: typeof SectorsRoute
-    }
-    '/insights/$slug': {
-      id: '/insights/$slug'
-      path: '/insights/$slug'
-      fullPath: '/insights/$slug'
-      preLoaderRoute: typeof InsightsSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/events/$eventId': {
-      id: '/events/$eventId'
-      path: '/events/$eventId'
-      fullPath: '/events/$eventId'
-      preLoaderRoute: typeof EventsEventIdRouteImport
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/$slug': {
@@ -1053,32 +906,158 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/events/': {
+      id: '/events/'
+      path: '/events'
+      fullPath: '/events/'
+      preLoaderRoute: typeof EventsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/events/$eventId': {
+      id: '/events/$eventId'
+      path: '/events/$eventId'
+      fullPath: '/events/$eventId'
+      preLoaderRoute: typeof EventsEventIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/insights/': {
+      id: '/insights/'
+      path: '/insights'
+      fullPath: '/insights/'
+      preLoaderRoute: typeof InsightsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/insights/$slug': {
+      id: '/insights/$slug'
+      path: '/insights/$slug'
+      fullPath: '/insights/$slug'
+      preLoaderRoute: typeof InsightsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products/': {
+      id: '/products/'
+      path: '/'
+      fullPath: '/products/'
+      preLoaderRoute: typeof ProductsIndexRouteImport
+      parentRoute: typeof ProductsRoute
+    }
+    '/sectors/': {
+      id: '/sectors/'
+      path: '/'
+      fullPath: '/sectors/'
+      preLoaderRoute: typeof SectorsIndexRouteImport
+      parentRoute: typeof SectorsRoute
+    }
+    '/sectors/$sectorId': {
+      id: '/sectors/$sectorId'
+      path: '/$sectorId'
+      fullPath: '/sectors/$sectorId'
+      preLoaderRoute: typeof SectorsSectorIdRouteImport
+      parentRoute: typeof SectorsRoute
+    }
+    '/services_/access-control': {
+      id: '/services_/access-control'
+      path: '/services/access-control'
+      fullPath: '/services/access-control'
+      preLoaderRoute: typeof ServicesAccessControlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/audio-visual': {
+      id: '/services_/audio-visual'
+      path: '/services/audio-visual'
+      fullPath: '/services/audio-visual'
+      preLoaderRoute: typeof ServicesAudioVisualRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/building-management': {
+      id: '/services_/building-management'
+      path: '/services/building-management'
+      fullPath: '/services/building-management'
+      preLoaderRoute: typeof ServicesBuildingManagementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/car-parking': {
+      id: '/services_/car-parking'
+      path: '/services/car-parking'
+      fullPath: '/services/car-parking'
+      preLoaderRoute: typeof ServicesCarParkingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/custom-solution': {
+      id: '/services_/custom-solution'
+      path: '/services/custom-solution'
+      fullPath: '/services/custom-solution'
+      preLoaderRoute: typeof ServicesCustomSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/fire-alarm': {
+      id: '/services_/fire-alarm'
+      path: '/services/fire-alarm'
+      fullPath: '/services/fire-alarm'
+      preLoaderRoute: typeof ServicesFireAlarmRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/intrusion-system': {
+      id: '/services_/intrusion-system'
+      path: '/services/intrusion-system'
+      fullPath: '/services/intrusion-system'
+      preLoaderRoute: typeof ServicesIntrusionSystemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/leak-detection': {
+      id: '/services_/leak-detection'
+      path: '/services/leak-detection'
+      fullPath: '/services/leak-detection'
+      preLoaderRoute: typeof ServicesLeakDetectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/public-address': {
+      id: '/services_/public-address'
+      path: '/services/public-address'
+      fullPath: '/services/public-address'
+      preLoaderRoute: typeof ServicesPublicAddressRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/room-control': {
+      id: '/services_/room-control'
+      path: '/services/room-control'
+      fullPath: '/services/room-control'
+      preLoaderRoute: typeof ServicesRoomControlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/surveillance': {
+      id: '/services_/surveillance'
+      path: '/services/surveillance'
+      fullPath: '/services/surveillance'
+      preLoaderRoute: typeof ServicesSurveillanceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/vesda': {
+      id: '/services_/vesda'
+      path: '/services/vesda'
+      fullPath: '/services/vesda'
+      preLoaderRoute: typeof ServicesVesdaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/technical-tips/': {
+      id: '/technical-tips/'
+      path: '/'
+      fullPath: '/technical-tips/'
+      preLoaderRoute: typeof TechnicalTipsIndexRouteImport
+      parentRoute: typeof TechnicalTipsRoute
+    }
+    '/technical-tips/$tipId': {
+      id: '/technical-tips/$tipId'
+      path: '/$tipId'
+      fullPath: '/technical-tips/$tipId'
+      preLoaderRoute: typeof TechnicalTipsTipIdRouteImport
+      parentRoute: typeof TechnicalTipsRoute
+    }
     '/products/$slug/': {
       id: '/products/$slug/'
       path: '/$slug'
       fullPath: '/products/$slug/'
       preLoaderRoute: typeof ProductsSlugIndexRouteImport
-      parentRoute: typeof ProductsRoute
-    }
-    '/technical-tips/system/$systemSlug': {
-      id: '/technical-tips/system/$systemSlug'
-      path: '/system/$systemSlug'
-      fullPath: '/technical-tips/system/$systemSlug'
-      preLoaderRoute: typeof TechnicalTipsSystemSystemSlugRouteImport
-      parentRoute: typeof TechnicalTipsRoute
-    }
-    '/products/detail/$productId': {
-      id: '/products/detail/$productId'
-      path: '/detail/$productId'
-      fullPath: '/products/detail/$productId'
-      preLoaderRoute: typeof ProductsDetailProductIdRouteImport
-      parentRoute: typeof ProductsRoute
-    }
-    '/products/$slug/$subcategory': {
-      id: '/products/$slug/$subcategory'
-      path: '/$slug/$subcategory'
-      fullPath: '/products/$slug/$subcategory'
-      preLoaderRoute: typeof ProductsSlugSubcategoryRouteImport
       parentRoute: typeof ProductsRoute
     }
     '/products/$slug/$': {
@@ -1088,60 +1067,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProductsSlugSplatRouteImport
       parentRoute: typeof ProductsRoute
     }
-    '/products/access-control/salto/$productId': {
-      id: '/products/access-control/salto/$productId'
-      path: '/access-control/salto/$productId'
-      fullPath: '/products/access-control/salto/$productId'
-      preLoaderRoute: typeof ProductsAccessControlSaltoProductIdRouteImport
+    '/products/$slug/$subcategory': {
+      id: '/products/$slug/$subcategory'
+      path: '/$slug/$subcategory'
+      fullPath: '/products/$slug/$subcategory'
+      preLoaderRoute: typeof ProductsSlugSubcategoryRouteImport
       parentRoute: typeof ProductsRoute
     }
-    '/products/access-control/honeywell/upgrades': {
-      id: '/products/access-control/honeywell/upgrades'
-      path: '/access-control/honeywell/upgrades'
-      fullPath: '/products/access-control/honeywell/upgrades'
-      preLoaderRoute: typeof ProductsAccessControlHoneywellUpgradesRouteImport
+    '/products/detail/$productId': {
+      id: '/products/detail/$productId'
+      path: '/detail/$productId'
+      fullPath: '/products/detail/$productId'
+      preLoaderRoute: typeof ProductsDetailProductIdRouteImport
       parentRoute: typeof ProductsRoute
     }
-    '/products/access-control/honeywell/software': {
-      id: '/products/access-control/honeywell/software'
-      path: '/access-control/honeywell/software'
-      fullPath: '/products/access-control/honeywell/software'
-      preLoaderRoute: typeof ProductsAccessControlHoneywellSoftwareRouteImport
-      parentRoute: typeof ProductsRoute
+    '/technical-tips/system/$systemSlug': {
+      id: '/technical-tips/system/$systemSlug'
+      path: '/system/$systemSlug'
+      fullPath: '/technical-tips/system/$systemSlug'
+      preLoaderRoute: typeof TechnicalTipsSystemSystemSlugRouteImport
+      parentRoute: typeof TechnicalTipsRoute
     }
-    '/products/access-control/honeywell/readers': {
-      id: '/products/access-control/honeywell/readers'
-      path: '/access-control/honeywell/readers'
-      fullPath: '/products/access-control/honeywell/readers'
-      preLoaderRoute: typeof ProductsAccessControlHoneywellReadersRouteImport
-      parentRoute: typeof ProductsRoute
-    }
-    '/products/access-control/honeywell/lobby-kiosks': {
-      id: '/products/access-control/honeywell/lobby-kiosks'
-      path: '/access-control/honeywell/lobby-kiosks'
-      fullPath: '/products/access-control/honeywell/lobby-kiosks'
-      preLoaderRoute: typeof ProductsAccessControlHoneywellLobbyKiosksRouteImport
-      parentRoute: typeof ProductsRoute
-    }
-    '/products/access-control/honeywell/door-hardware': {
-      id: '/products/access-control/honeywell/door-hardware'
-      path: '/access-control/honeywell/door-hardware'
-      fullPath: '/products/access-control/honeywell/door-hardware'
-      preLoaderRoute: typeof ProductsAccessControlHoneywellDoorHardwareRouteImport
-      parentRoute: typeof ProductsRoute
-    }
-    '/products/access-control/honeywell/credentials': {
-      id: '/products/access-control/honeywell/credentials'
-      path: '/access-control/honeywell/credentials'
-      fullPath: '/products/access-control/honeywell/credentials'
-      preLoaderRoute: typeof ProductsAccessControlHoneywellCredentialsRouteImport
-      parentRoute: typeof ProductsRoute
-    }
-    '/products/access-control/honeywell/control-panels': {
-      id: '/products/access-control/honeywell/control-panels'
-      path: '/access-control/honeywell/control-panels'
-      fullPath: '/products/access-control/honeywell/control-panels'
-      preLoaderRoute: typeof ProductsAccessControlHoneywellControlPanelsRouteImport
+    '/products/access-control/honeywell/accessories': {
+      id: '/products/access-control/honeywell/accessories'
+      path: '/access-control/honeywell/accessories'
+      fullPath: '/products/access-control/honeywell/accessories'
+      preLoaderRoute: typeof ProductsAccessControlHoneywellAccessoriesRouteImport
       parentRoute: typeof ProductsRoute
     }
     '/products/access-control/honeywell/control-panel-kits': {
@@ -1151,11 +1102,60 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProductsAccessControlHoneywellControlPanelKitsRouteImport
       parentRoute: typeof ProductsRoute
     }
-    '/products/access-control/honeywell/accessories': {
-      id: '/products/access-control/honeywell/accessories'
-      path: '/access-control/honeywell/accessories'
-      fullPath: '/products/access-control/honeywell/accessories'
-      preLoaderRoute: typeof ProductsAccessControlHoneywellAccessoriesRouteImport
+    '/products/access-control/honeywell/control-panels': {
+      id: '/products/access-control/honeywell/control-panels'
+      path: '/access-control/honeywell/control-panels'
+      fullPath: '/products/access-control/honeywell/control-panels'
+      preLoaderRoute: typeof ProductsAccessControlHoneywellControlPanelsRouteImport
+      parentRoute: typeof ProductsRoute
+    }
+    '/products/access-control/honeywell/credentials': {
+      id: '/products/access-control/honeywell/credentials'
+      path: '/access-control/honeywell/credentials'
+      fullPath: '/products/access-control/honeywell/credentials'
+      preLoaderRoute: typeof ProductsAccessControlHoneywellCredentialsRouteImport
+      parentRoute: typeof ProductsRoute
+    }
+    '/products/access-control/honeywell/door-hardware': {
+      id: '/products/access-control/honeywell/door-hardware'
+      path: '/access-control/honeywell/door-hardware'
+      fullPath: '/products/access-control/honeywell/door-hardware'
+      preLoaderRoute: typeof ProductsAccessControlHoneywellDoorHardwareRouteImport
+      parentRoute: typeof ProductsRoute
+    }
+    '/products/access-control/honeywell/lobby-kiosks': {
+      id: '/products/access-control/honeywell/lobby-kiosks'
+      path: '/access-control/honeywell/lobby-kiosks'
+      fullPath: '/products/access-control/honeywell/lobby-kiosks'
+      preLoaderRoute: typeof ProductsAccessControlHoneywellLobbyKiosksRouteImport
+      parentRoute: typeof ProductsRoute
+    }
+    '/products/access-control/honeywell/readers': {
+      id: '/products/access-control/honeywell/readers'
+      path: '/access-control/honeywell/readers'
+      fullPath: '/products/access-control/honeywell/readers'
+      preLoaderRoute: typeof ProductsAccessControlHoneywellReadersRouteImport
+      parentRoute: typeof ProductsRoute
+    }
+    '/products/access-control/honeywell/software': {
+      id: '/products/access-control/honeywell/software'
+      path: '/access-control/honeywell/software'
+      fullPath: '/products/access-control/honeywell/software'
+      preLoaderRoute: typeof ProductsAccessControlHoneywellSoftwareRouteImport
+      parentRoute: typeof ProductsRoute
+    }
+    '/products/access-control/honeywell/upgrades': {
+      id: '/products/access-control/honeywell/upgrades'
+      path: '/access-control/honeywell/upgrades'
+      fullPath: '/products/access-control/honeywell/upgrades'
+      preLoaderRoute: typeof ProductsAccessControlHoneywellUpgradesRouteImport
+      parentRoute: typeof ProductsRoute
+    }
+    '/products/access-control/salto/$productId': {
+      id: '/products/access-control/salto/$productId'
+      path: '/access-control/salto/$productId'
+      fullPath: '/products/access-control/salto/$productId'
+      preLoaderRoute: typeof ProductsAccessControlSaltoProductIdRouteImport
       parentRoute: typeof ProductsRoute
     }
   }

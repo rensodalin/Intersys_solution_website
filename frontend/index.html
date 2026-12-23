@@ -1,18 +1,24 @@
+```html
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BS04WLM7GQ"></script>
+    <!-- Google Tag Manager -->
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-BS04WLM7GQ');
+      (function(w,d,s,l,i){
+        w[l]=w[l]||[];
+        w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),
+            dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;
+        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-T8KLDVTW');
     </script>
+    <!-- End Google Tag Manager -->
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,39 +26,76 @@
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
       rel="stylesheet"
     />
+
     <link rel="icon" type="image/png" href="/favicon.png?v=2" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <title>Intersys Solutions — Smart Building & Engineering Systems | Cambodia</title>
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+
+    <title>
+      Intersys Solutions — Smart Building & Engineering Systems | Cambodia
+    </title>
+
     <meta
       name="description"
       content="Intersys Solutions Co., Ltd. engineers, integrates and maintains smart building, fire safety, security and IoT systems in Cambodia. Authorized Honeywell Engineering System Distributor."
     />
-    <meta name="keywords" content="Intersys Solutions, smart building Cambodia, fire alarm Cambodia, BMS, access control, Honeywell distributor Cambodia, security systems" />
+
+    <meta
+      name="keywords"
+      content="Intersys Solutions, smart building Cambodia, fire alarm Cambodia, BMS, access control, Honeywell distributor Cambodia, security systems"
+    />
+
     <meta name="author" content="Intersys Solutions Co., Ltd." />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://www.intersys-solutions.com.kh/" />
 
+    <link
+      rel="canonical"
+      href="https://www.intersys-solutions.com.kh/"
+    />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Intersys Solutions" />
-    <meta property="og:title" content="Intersys Solutions — Smart Building & Engineering Systems | Cambodia" />
+
+    <meta
+      property="og:title"
+      content="Intersys Solutions — Smart Building & Engineering Systems | Cambodia"
+    />
+
     <meta
       property="og:description"
       content="Smart building, fire safety, security and IoT engineering for a safer future. Authorized Honeywell Engineering System Distributor in Cambodia."
     />
-    <meta property="og:url" content="https://www.intersys-solutions.com.kh/" />
+
+    <meta
+      property="og:url"
+      content="https://www.intersys-solutions.com.kh/"
+    />
+
     <meta property="og:locale" content="en_US" />
 
+    <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Intersys Solutions — Smart Building & Engineering Systems | Cambodia" />
+
+    <meta
+      name="twitter:title"
+      content="Intersys Solutions — Smart Building & Engineering Systems | Cambodia"
+    />
+
     <meta
       name="twitter:description"
       content="Smart building, fire safety, security and IoT engineering for a safer future. Authorized Honeywell Engineering System Distributor in Cambodia."
     />
+
     <meta name="theme-color" content="#081F3D" />
 
+    <!-- Organization Structured Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -80,7 +123,20 @@
   </head>
 
   <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-T8KLDVTW"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+      ></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
     <div id="root"></div>
+
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
+```
